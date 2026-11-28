@@ -32,6 +32,8 @@
 **Prompt système** : répondre uniquement à partir du contexte fourni, répondre « Je ne sais pas… » si l'information est absente, ne rien inventer,
 citer les passages par leur numéro `[n]`, répondre en français.
 
+**Refus** : si la réponse indique que l'information est absente (« Je ne sais pas… »), la liste des sources est vide : `POST /chat` renvoie `sources: []` et `found: false`, et `POST /chat/stream` n'envoie pas d'événement `sources`. En flux, les sources sont envoyées après la réponse, seulement si elle a été trouvée.
+
 ## 4. API
 | Méthode et route | Corps / paramètres | Réponse |
 |---|---|---|

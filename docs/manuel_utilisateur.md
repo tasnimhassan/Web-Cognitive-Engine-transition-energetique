@@ -17,7 +17,7 @@ En haut à droite, deux voyants indiquent l'état du système :
 **Lire une réponse**
 - Les nombres entre crochets (`[1]`, `[2]`) renvoient aux sources listées sous la réponse.
 - Chaque source indique le fichier, la page et la pertinence ; un clic affiche l'extrait exact.
-- « Je ne sais pas » signifie que l'information n'est pas dans les documents : le système n'invente pas.
+- « Je ne sais pas » signifie que l'information n'est pas dans les documents : le système n'invente pas et **n'affiche alors aucune source**.
 
 **Bonnes pratiques** : questions précises (chiffres, dates, acteurs), une idée par question, reformuler si la réponse est vague.
 
