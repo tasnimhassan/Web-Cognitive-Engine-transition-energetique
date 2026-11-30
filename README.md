@@ -137,4 +137,4 @@ La recette utilise les questions de `docs/validation_questions.json` (dont une q
 
 ## Outils libres utilisés
 Python, pdfplumber, BeautifulSoup, python-docx, sentence-transformers (Hugging Face), ChromaDB, FastAPI, Uvicorn, Ollama (Llama 3.2), Git.
-Les documents du corpus restent la propriété de leurs auteurs ; seules leurs adresses sont fournies.
+
