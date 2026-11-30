@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WebCognitive Engine</title>
+<link rel="icon" type="image/png" href="/static/logo.png">
 <style>
 :root{--bg:#f4f8fa;--card:#fff;--ink:#0b2a3a;--muted:#5b7482;--teal:#1c7c8c;--amber:#f2a900;--line:#d5e2e7;--user:#12495f;--err:#b3261e}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1a22;--card:#12272f;--ink:#e8f1f4;--muted:#93aab5;--teal:#3fb0c2;--line:#244350;--user:#1c7c8c;--err:#ff8a80}}
@@ -63,11 +64,15 @@ nav{display:flex;gap:6px}
 .detail{margin-top:10px;font-size:13px;border-top:1px solid var(--line);padding-top:8px}
 .scatter svg{width:100%;height:auto;background:var(--bg);border-radius:8px}
 .refresh{font-size:13px;padding:6px 12px;cursor:pointer}
+
+.brand{display:flex;align-items:center;gap:12px}
+.logo{height:42px;width:auto;display:block}
+@media (prefers-color-scheme:dark){.logo{filter:invert(1)}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Web<span>Cognitive</span> Engine <small style="color:var(--muted);font-weight:400">| transition énergétique</small></h1>
+ <div class="brand"><img class="logo" src="/static/logo.png" alt="Logo"> <h1>Web<span>Cognitive</span> Engine <small style="color:var(--muted);font-weight:400">| transition énergétique</small></h1></div>
   <nav><button class="tab active" id="tab-chat">Chat</button><button class="tab" id="tab-dash">Analyse du corpus</button></nav>
   <div class="status"><span class="pill" id="st-db">base…</span><span class="pill" id="st-llm">Ollama…</span></div>
 </header>
