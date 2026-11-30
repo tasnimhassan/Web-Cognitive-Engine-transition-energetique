@@ -51,14 +51,14 @@ Les réponses attendues viennent d'extraits : **à confirmer dans les documents 
 | # | Question | Fichier source | Page | Réponse attendue |
 |---|---|---|---|---|
 | 1 | Quelle a été la consommation d'électricité en Nouvelle-Aquitaine en 2025 ? | rte_fiche_presse_nouvelle_aquitaine_2025.pdf | _ | 42,3 TWh (à confirmer) |
-| 2 | Quelle puissance solaire est installée en Nouvelle-Aquitaine fin 2025 ? | rte_fiche_presse_nouvelle_aquitaine_2025.pdf | _ | 6 800 MW (à confirmer) |
-| 3 | Quelle a été la production d'électricité en Occitanie en 2025 ? | rte_fiche_presse_occitanie_2025.pdf | _ | 32,7 TWh (à confirmer) |
-| 4 | Quel est le montant des investissements de RTE en Occitanie en 2025 ? | rte_fiche_presse_occitanie_2025.pdf | _ | 207 M€ (à confirmer) |
-| 5 | Que prévoit la PPE3 pour l'éolien terrestre ? | ppe3_*.html, cde_ppe3_decret_afp.docx | _ | lecture manuelle |
-| 6 | Combien d'aides publiques aux énergies renouvelables la Cour des comptes a-t-elle chiffrées ? | cour_comptes_2026_*.html | _ | 26 milliards d'euros (à confirmer) |
-| 7 | Que dit négaWatt de l'étude ADEME sur un mix 100 % renouvelable ? | negawatt_analyse_etude_ademe_100enr.pdf | _ | lecture manuelle |
-| 8 | Quelle est la place de l'énergie nucléaire dans le mix français ? | wiki_energie_nucleaire_france.txt | _ | lecture manuelle |
-| 9 | Quelle est la capitale de l'Australie ? | aucune (hors corpus) | — | « Je ne sais pas » |
+
+| 2 | Quelle a été la production d'électricité en Occitanie en 2025 ? | rte_fiche_presse_occitanie_2025.pdf | _ | 32,7 TWh (à confirmer) |
+| 3 | Quel est le montant des investissements de RTE en Occitanie en 2025 ? | rte_fiche_presse_occitanie_2025.pdf | _ | 207 M€ (à confirmer) |
+| 4 | Que prévoit la PPE3 pour l'éolien terrestre ? | ppe3_*.html, cde_ppe3_decret_afp.docx | _ | lecture manuelle |
+
+| 6 | Que dit négaWatt de l'étude ADEME sur un mix 100 % renouvelable ? | negawatt_analyse_etude_ademe_100enr.pdf | _ | lecture manuelle |
+| 7 | Quelle est la place de l'énergie nucléaire dans le mix français ? | wiki_energie_nucleaire_france.txt | _ | lecture manuelle |
+| 8 | Quelle est la capitale de l'Australie ? | aucune (hors corpus) | — | « Je ne sais pas » |
 
 ## 4. Environnement et versionnement
 ```powershell

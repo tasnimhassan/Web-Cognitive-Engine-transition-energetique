@@ -76,7 +76,7 @@ def main():
         llm_ok = ls["ollama"] and ls["model_available"]
         check("Ollama et modele disponibles", llm_ok, ls["model"] if llm_ok else "lance Ollama et : ollama pull " + ls["model"])
 
-    print("\n=== 5. Questions de validation ===")
+    print("\n=== 8. Questions de validation ===")
     questions = json.loads((ROOT / "docs" / "validation_questions.json").read_text(encoding="utf-8"))
     rows, hits, total, kw_hits, kw_total = [], 0, 0, 0, 0
     for q in questions:
